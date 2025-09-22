@@ -5,6 +5,10 @@ from .serializers import PostSerializer, CommentSerializer
 from .permissions import IsAuthorOrReadOnly, IsVerifiedOrReadOnly
 from rest_framework.decorators import action
 from rest_framework.response import Response
+from django.http import HttpResponse
+
+def index(request):
+    return HttpResponse("Hello, Jamia Project Magazine Backend is working 🚀")
 
 # Create your views here.
 class PostViewSet(viewsets.ModelViewSet):
