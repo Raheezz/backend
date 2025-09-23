@@ -18,8 +18,8 @@ def api_root(request):
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/auth/", include("accounts.urls")),
-    path("api/", include("core.urls")),          # ✅ core endpoints
-    path("api-root/", api_root, name="api-root"),  # ✅ moved to /api-root/ instead
+    path("api/", include("core.urls")),          # ✅ include all API endpoints (posts, comments, etc.)
+    path("api-root/", api_root, name="api-root"),
     path("", home, name="home"),
 ]
 
