@@ -148,6 +148,7 @@ MEDIA_ROOT = BASE_DIR / "media"
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
+    "https://frontend-three-psi-15.vercel.app",  # your Vercel frontend
 ]
 
 from datetime import timedelta
