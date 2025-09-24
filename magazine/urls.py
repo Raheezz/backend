@@ -13,7 +13,7 @@ def api_root(request):
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/", include("core.urls")),       # ✅ IMPORTANT
-    path('api/accounts/', include('accounts.urls')), 
+    path('api/auth/', include('accounts.urls')), 
     path("api-root/", api_root, name="api-root"),
     path("", home, name="home"),
 ]
