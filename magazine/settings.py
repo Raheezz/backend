@@ -181,3 +181,8 @@ EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
 # EMAIL_HOST_USER = "your-email@gmail.com"
 # EMAIL_HOST_PASSWORD = "your-app-password"
 # DEFAULT_FROM_EMAIL = "Jamia Magazine <your-email@gmail.com>"
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://raheesmk.pythonanywhere.com",
+]
+
