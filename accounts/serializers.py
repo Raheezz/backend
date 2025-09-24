@@ -50,15 +50,6 @@ class RegisterSerializer(serializers.ModelSerializer):
         model = User
         fields = ("id", "username", "email", "password", "first_name", "last_name")
 
-    def validate_email(self, value):
-        """Allow only official college emails."""
-        allowed_domain = "jamia.ac.in"
-        if not value.lower().endswith(f"@{allowed_domain}"):
-            raise serializers.ValidationError(
-                f"Only college emails (@{allowed_domain}) are allowed for registration."
-            )
-        return value
-
     def create(self, validated_data):
         user = User.objects.create_user(
             username=validated_data["username"],
@@ -69,3 +60,4 @@ class RegisterSerializer(serializers.ModelSerializer):
         )
         # is_verified stays False until admin approves
         return user
+
